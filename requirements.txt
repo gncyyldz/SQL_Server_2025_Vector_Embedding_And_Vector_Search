@@ -1,0 +1,6 @@
+flask
+pyodbc
+sentence-transformers
+Pillow
+torch
+numpy 
